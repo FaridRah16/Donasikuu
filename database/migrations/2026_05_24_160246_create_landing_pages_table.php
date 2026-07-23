@@ -11,7 +11,7 @@ return new class extends Migration {
             $table->id();
             $table->string('app_name')->default('DONASIKU');
             $table->string('hero_title')->default('Donasi Mudah Bersama DONASIKU.');
-            $table->text('hero_description')->default('Platform donasi barang layak pakai untuk warga RW 03.');
+            $table->string('hero_description')->default('Platform donasi barang layak pakai untuk warga RW 03.');
             $table->string('hero_background')->nullable();
             $table->timestamps();
         });
