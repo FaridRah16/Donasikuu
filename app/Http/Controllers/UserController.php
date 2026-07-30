@@ -38,7 +38,11 @@ class UserController extends Controller
             'name'   => 'required|string|max:255',
             'email'  => 'required|email|max:255|unique:users,email,' . $id,
             'no_telp'=> 'nullable|string|max:20',
+<<<<<<< HEAD
             'alamat' => 'nullable|string',
+=======
+            'alamat' => 'nullable|string|min:15|max:255',
+>>>>>>> upstream/main
         ]);
 
         $user = User::findOrFail($id);
@@ -79,7 +83,11 @@ class UserController extends Controller
             'email'          => 'required|email|max:255|unique:users,email,' . Auth::id(),
             'no_telp'        => 'nullable|string|max:20',
             'jenis_kelamin'  => 'nullable|in:L,P',
+<<<<<<< HEAD
             'alamat'         => 'nullable|string',
+=======
+            'alamat'         => 'nullable|string|min:15|max:255',
+>>>>>>> upstream/main
             'rt'             => 'nullable|string|max:5',
         ]);
 

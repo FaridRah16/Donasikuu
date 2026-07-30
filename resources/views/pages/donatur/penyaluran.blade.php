@@ -38,7 +38,11 @@
 
                             <td class="font-weight-bold">{{ $d->donasi->nama_barang ?? '-' }}</td>
 
+<<<<<<< HEAD
                             <td class="text-center font-weight-bold">{{ $d->donasi->jumlah ?? '-' }}</td>
+=======
+                            <td class="text-center font-weight-bold">{{ $d->jumlah_disalurkan }}</td>
+>>>>>>> upstream/main
 
                             <td>{{ $d->penerima->nama ?? '-' }}</td>
 
