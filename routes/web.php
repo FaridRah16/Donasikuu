@@ -194,12 +194,11 @@ Route::get('/email/verify', function () {
 })->middleware('auth')->name('verification.notice');
 
 Route::get('/email/verify/{id}/{hash}', function (EmailVerificationRequest $request) {
-    if ($request->user()->hasVerifiedEmail()) {
-        return redirect()->route('login')
-            ->with('success', 'Email sudah diverifikasi, silakan login.');
-    }
-
     $request->fulfill();
+
+    Auth::logout();
+    $request->session()->invalidate();
+    $request->session()->regenerateToken();
 
     return redirect()->route('login')
         ->with('success', 'Email berhasil diverifikasi, silakan login.');

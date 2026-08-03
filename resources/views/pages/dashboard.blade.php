@@ -60,26 +60,28 @@
     </div>
 
     <!-- Tabel Donasi Terbaru -->
-    <div class="card shadow mb-4">
-        <div class="card-header">
-            <h6 class="m-0 font-weight-bold text-primary">Donasi Terbaru</h6>
-        </div>
-        <div class="card-body">
-            <table class="table table-bordered">
+    <!-- Tabel Donasi Terbaru -->
+<div class="card shadow mb-4">
+    <div class="card-header">
+        <h6 class="m-0 font-weight-bold text-primary">Donasi Terbaru</h6>
+    </div>
+    <div class="card-body p-0">
+        <div class="w-100 overflow-auto">
+            <table class="table table-bordered mb-0" style="min-width: 700px;">
                 <thead>
                     <tr>
                         <th>Nama Barang</th>
-                        <th>Jumlah</th>
-                        <th>Status</th>
-                        <th>Tanggal</th>
+                        <th class="text-nowrap">Jumlah</th>
+                        <th class="text-nowrap">Status</th>
+                        <th class="text-nowrap">Tanggal</th>
                     </tr>
                 </thead>
                 <tbody>
                     @forelse ($donasiTerbaru as $item)
                         <tr>
                             <td>{{ $item->nama_barang }}</td>
-                            <td>{{ $item->jumlah }}</td>
-                            <td class="text-start align-middle">
+                            <td class="text-nowrap">{{ $item->jumlah }}</td>
+                            <td class="text-start align-middle text-nowrap">
                                 <span class="badge px-3 py-2 text-capitalize
                                     @if($item->status_donasi == 'pending')
                                         bg-warning text-dark
@@ -94,7 +96,7 @@
                                     {{ $item->status_donasi }}
                                 </span>
                             </td>
-                            <td>{{ $item->tanggal_pengiriman }}</td>
+                            <td class="text-nowrap">{{ $item->tanggal_pengiriman }}</td>
                         </tr>
                     @empty
                         <tr>
@@ -105,6 +107,5 @@
             </table>
         </div>
     </div>
-
 </div>
 @endsection

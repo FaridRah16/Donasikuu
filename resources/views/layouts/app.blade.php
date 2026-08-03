@@ -101,8 +101,8 @@
 
     {{-- CHART --}}
     <script src="{{ asset('template/vendor/chart.js/Chart.min.js') }}"></script>
-    <script src="{{ asset('template/js/demo/chart-area-demo.js') }}"></script>
-    <script src="{{ asset('template/js/demo/chart-pie-demo.js') }}"></script>
+   {{-- <script src="{{ asset('template/js/demo/chart-area-demo.js') }}"></script> --}}
+   {{-- <script src="{{ asset('template/js/demo/chart-pie-demo.js') }}"></script> --}}
 
     {{-- SWEETALERT --}}
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>

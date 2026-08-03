@@ -158,35 +158,18 @@
 
                                     @if($item->status_donasi == 'pending')
                                         <form action="{{ route('data_donasi.proses', $item->id) }}" method="POST">
-<<<<<<< HEAD
-                                            @csrf @method('PUT')
-=======
                                             @csrf
                                             @method('PUT')
->>>>>>> upstream/main
                                             <button class="btn btn-sm btn-info px-3">Proses</button>
                                         </form>
 
                                         <form action="{{ route('data_donasi.tolak', $item->id) }}" method="POST">
-<<<<<<< HEAD
-                                            @csrf @method('PUT')
-=======
                                             @csrf
                                             @method('PUT')
->>>>>>> upstream/main
                                             <button class="btn btn-sm btn-warning px-3">Tolak</button>
                                         </form>
                                     @endif
 
-<<<<<<< HEAD
-                                    <form action="{{ route('data_donasi.destroy', $item->id) }}"
-                                        method="POST" class="form-hapus">
-                                        @csrf @method('DELETE')
-                                        <button type="button" class="btn btn-sm btn-danger px-3 btn-hapus">
-                                            Hapus
-                                        </button>
-                                    </form>
-=======
                                     @if($item->status_donasi != 'disalurkan')
                                         <form action="{{ route('data_donasi.destroy', $item->id) }}"
                                             method="POST" class="form-hapus">
@@ -200,8 +183,6 @@
                                     @else
                                         <span class="text-muted">-</span>
                                     @endif
->>>>>>> upstream/main
-
                                 </div>
                             </td>
 
