@@ -170,19 +170,26 @@
                                         </form>
                                     @endif
 
-                                    @if($item->status_donasi != 'disalurkan')
+                                    @if($item->status_donasi == 'pending' || $item->status_donasi == 'ditolak')
+
                                         <form action="{{ route('data_donasi.destroy', $item->id) }}"
                                             method="POST" class="form-hapus">
+
                                             @csrf
                                             @method('DELETE')
 
                                             <button type="button" class="btn btn-sm btn-danger px-3 btn-hapus">
                                                 Hapus
                                             </button>
+
                                         </form>
+
                                     @else
+
                                         <span class="text-muted">-</span>
+
                                     @endif
+
                                 </div>
                             </td>
 

@@ -27,7 +27,7 @@
         </span>
 
         <span class="badge badge-success px-3 py-2">
-            Total Barang: {{ $data->sum('jumlah') }}
+            Total Barang: {{ $data->sum('jumlah_disalurkan') }}
         </span>
     </div>
 
@@ -58,7 +58,7 @@
 
                             <td>{{ $d->donasi->nama_barang ?? '-' }}</td>
 
-                            <td class="text-center font-weight-bold">{{ $d->donasi->jumlah ?? '-' }}</td>
+                            <td class="text-center font-weight-bold">{{ $d->jumlah_disalurkan ?? '-' }}</td>
 
                             <td style="white-space:normal; font-size:12.5px; color:#555;">
                                 {{ $d->lokasi ?? '-' }}
